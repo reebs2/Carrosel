@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Viajes Increíbles 🌴</title>
+  <title>Viajes 🌴</title>
 
   <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
   <style>
     body {
-      background-color: #f5f5f5;
+      background-color: #d8d6d8;
       font-family: Arial, sans-serif;
     }
 
@@ -21,7 +21,7 @@
     }
 
     .travel-description {
-      background-color: rgb(251, 249, 249);
+      background-color: rgb(237, 232, 232);
       padding: 2rem;
       margin-top: 2rem;
       border-radius: 10px;
@@ -42,7 +42,7 @@
   <!-- NAVBAR SUPERIOR -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="#">🌍 Viajes</a>
+      <a class="navbar-brand fw-bold" href="#">🌍Projecte de Areeba</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -156,7 +156,7 @@
 
   <!-- 📍 BARRA INFERIOR / FOOTER -->
   <footer>
-    <h5>🌐 Explora el mundo con nosotros</h5>
+    <h5>🌐 Explora el mundo con Areeba</h5>
     <p class="mb-0">© 2025 Viajes Increíbles | Todos los derechos reservados</p>
   </footer>
 
